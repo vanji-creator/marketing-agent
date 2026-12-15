@@ -1,0 +1,9 @@
+[project]
+name = "campaign-planner"
+version = "0.1.0"
+description = "Evidence-checked campaign budget planner"
+requires-python = ">=3.12"
+dependencies = ["openai"]
+
+[tool.uv]
+package = false
